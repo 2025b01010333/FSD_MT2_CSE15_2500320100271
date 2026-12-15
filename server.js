@@ -23,6 +23,8 @@ app.use("/api/products", require("./routes/productRoutes"));
 // Module 2: Shopping Cart Management API
 app.use("/api/cart", require("./routes/cartRoutes"));
 
+// Module 3: Order Management
+app.use("/api/orders", require("./routes/orderRoutes"));
 // Default route
 app.get("/", (req, res) => {
   res.send("E-Commerce API is running successfully");
