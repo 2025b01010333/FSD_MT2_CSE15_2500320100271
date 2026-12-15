@@ -1,0 +1,30 @@
+{
+  "name": "fsd_mt2_cse15_2500320100271",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/2025b01010333/FSD_MT2_CSE15_2500320100271.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/2025b01010333/FSD_MT2_CSE15_2500320100271/issues"
+  },
+  "homepage": "https://github.com/2025b01010333/FSD_MT2_CSE15_2500320100271#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
