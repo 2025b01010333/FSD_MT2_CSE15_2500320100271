@@ -58,8 +58,6 @@ router.post("/", async (req, res) => {
     });
   }
 });
-
-// 2. Get cart items by username (GET)
 router.get("/:userName", async (req, res) => {
   try {
     const cartItems = await Cart.find({
